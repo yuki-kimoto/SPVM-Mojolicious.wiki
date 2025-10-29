@@ -6,3 +6,4 @@
 - Placeholder type
 - Controller and action
 - _method parameter
+- route name
