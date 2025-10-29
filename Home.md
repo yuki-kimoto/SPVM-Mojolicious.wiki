@@ -1,5 +1,6 @@
 ## Unsupported Features
 
-- Embdded applications
-- Conditions
-- Placeholder Types
+- Embdded application
+- Partial route
+- Condition
+- Placeholder type
