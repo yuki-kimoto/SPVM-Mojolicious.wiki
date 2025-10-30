@@ -8,3 +8,4 @@
 - _method parameter
 - Routing name lookup
 - Routing conditions
+- Routing shortcuts
