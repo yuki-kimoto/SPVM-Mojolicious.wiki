@@ -9,4 +9,6 @@
 - Routing name lookup
 - Routing conditions
 - Routing shortcuts
+- Routing constraint
 - Format detection
+- Format inheritance
