@@ -9,3 +9,4 @@
 - Routing name lookup
 - Routing conditions
 - Routing shortcuts
+- Format detection
