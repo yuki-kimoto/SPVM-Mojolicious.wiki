@@ -12,3 +12,4 @@
 - Routing constraint
 - Format detection
 - Format inheritance
+- Template variant
