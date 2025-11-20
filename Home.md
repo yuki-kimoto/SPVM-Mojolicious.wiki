@@ -15,3 +15,5 @@
 - Template variant
 - epl handler
 - Routing cache
+- Template space trimming (<% =%>)
+
