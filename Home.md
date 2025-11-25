@@ -17,4 +17,7 @@
 - Routing cache
 - Template space trimming (<% =%>)
 - Encrypted cookie
+- Controller helper
+- Renderer helper
+- Routes helper
 
