@@ -16,4 +16,5 @@
 - epl handler
 - Routing cache
 - Template space trimming (<% =%>)
+- Encrypted cookie
 
