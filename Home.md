@@ -20,5 +20,4 @@
 - Controller helper
 - Renderer helper
 - Routes helper
-- Template extends
 
