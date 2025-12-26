@@ -22,3 +22,4 @@
 - Routes helper
 - Template extends
 - content_for, content_with
+- Generate commands
